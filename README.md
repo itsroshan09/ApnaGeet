@@ -25,3 +25,7 @@ Add a track you have permission to stream, using an accessible HTTPS audio file 
 ## Troubleshooting
 
 If a song appears but cannot play, check that the audio URL returns playable media directly. The database entry and the audio file are separate resources.
+
+## License
+
+This project is licensed under the MIT License.
